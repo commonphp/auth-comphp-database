@@ -16,7 +16,8 @@
   },
   "require": {
     "php": "^8.5",
-    "comphp/auth": "^0.3"
+    "comphp/auth": "^0.3",
+    "comphp/database": "^0.3"
   },
   "require-dev": {
     "phpunit/phpunit": "^13.1",
